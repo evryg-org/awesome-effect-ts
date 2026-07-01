@@ -23,6 +23,7 @@ A curated list of awesome resources related to [effect-ts](https://www.effect.we
 
 ### Libraries based on effect-ts
 
+- [effect-bdd](https://github.com/tatemz/effect-bdd) - An Effect-native runner for testing Gherkin feature files with typed scenario chains
 - [effect-rpc](https://github.com/tim-smart/effect-rpc) - A type-safe RPC library for effect-ts
 - [effect-schema-class](https://github.com/tim-smart/effect-schema-class) - The power of @effect/schema and classes combined!
 
